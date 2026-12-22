@@ -1,6 +1,6 @@
 # Agent notes: vial_vampire_writeup
 
-MIT. This git is a note, not a finding tree.
+MITNC-1.0. This git is a note, not a finding tree.
 
 Do not restamp fly_vial `@e2e22b7`, vial_sanguis origin JSON, vial_sanguis2 `@7e32830` / science `4946ab5`, vial_morsus `@69f4f6d` / science `b106228`, vial_culex `@ddb73a8` / science `fa819c7`, or vial_handoff `@12d6952` / science `e843b8c`.
 
